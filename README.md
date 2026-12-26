@@ -50,3 +50,8 @@ Dùng thử 7 ngày. Bài hướng dẫn và kiến thức SEO, content marketin
 * [Wix](https://onicautomation.wixsite.com/onic-seo-automation)
 * [Threads](https://www.threads.com/@onicautomation)
 * [Webflow](https://onic-ai-seo-automation.webflow.io/)
+* [Strikingly](https://onicautomation.mystrikingly.com/)
+* [Product Hunt](https://www.producthunt.com/@onicautomation)
+* [Quora](https://www.quora.com/profile/Onic-AI-SEO-Automation)
+* [Teletype](https://teletype.in/@onicautomation)
+* [SlideShare](https://www.slideshare.net/HnhThng4)
