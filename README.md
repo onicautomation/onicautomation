@@ -47,3 +47,4 @@ Dùng thử 7 ngày. Bài hướng dẫn và kiến thức SEO, content marketin
 * [Scrapbox](https://scrapbox.io/onicautomation/Onic_AI_SEO_Automation)
 * [Crunchbase](https://www.crunchbase.com/organization/onic-ai-seo-automation)
 * [Padlet](https://padlet.com/onicautomation/onic-ai-seo-automation-s026qx36v32m7vxtnldc)
+* [Wix](https://onicautomation.wixsite.com/onic-seo-automation)
