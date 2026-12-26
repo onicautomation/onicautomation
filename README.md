@@ -55,3 +55,4 @@ Dùng thử 7 ngày. Bài hướng dẫn và kiến thức SEO, content marketin
 * [Quora](https://www.quora.com/profile/Onic-AI-SEO-Automation)
 * [Teletype](https://teletype.in/@onicautomation)
 * [SlideShare](https://www.slideshare.net/HnhThng4)
+* [Substack](https://substack.com/@onicautomation)
