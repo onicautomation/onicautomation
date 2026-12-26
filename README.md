@@ -1,58 +1,68 @@
 # Onic AI SEO Automation
 
-Onic AI SEO Automation (Onic.vn) là hệ thống SEO Automation giúp website lên kế hoạch, viết bài chuẩn SEO và tối ưu nội dung bằng AI, theo đúng giọng của từng thương hiệu. Onic do Hồ Đình Thắng sáng lập, với hơn 14 năm làm SEO và từng vận hành agency. Theo thông tin công bố trên Onic.vn, anh từng làm SEO cho một hệ thống thương mại điện tử đạt hơn 10.000 từ khóa top Google.
+**Hệ thống SEO Automation của người Việt**
 
-## Onic giúp được gì
+[![Kết quả SEO của onic.vn trên Google](https://onic.vn/wp-content/uploads/2026/12/ket-qua-seo-onic-vn-top-google-ai-de-xuat.webp)](https://sites.google.com/view/onic-ai-seo-automation)
 
-* Viết bài chuẩn SEO bằng AI: tạo bài mới theo từ khóa, ý định tìm kiếm và Brand Context riêng của doanh nghiệp.
-* Làm mới bài cũ: dựa vào dữ liệu Google Search Console để tìm bài tụt hạng và cập nhật nội dung.
-* Tối ưu SEO Onpage: title, meta description, heading, liên kết nội bộ.
-* Quản lý kế hoạch từ khóa: Onic SEO Manager Agent chặn trùng lặp và ăn thịt từ khóa, kiểm duyệt nội dung trước khi đăng.
-* Xây dựng thực thể thương hiệu: Onic Social Brand Entity đưa nội dung từ website lên các mạng xã hội.
-* Onic Trust Hub: mạng lưới website có sản phẩm, dịch vụ thật, tự nguyện trích dẫn nguồn của nhau.
-* Kiểm tra SEO và GEO website miễn phí, giúp nội dung sẵn sàng cho Google và AI Search.
+Website mới lập hơn một tháng, chưa backlink, chưa quảng cáo. Hai ngày sau khi đăng, bài viết lên Top 4 Google và được Google AI đề xuất. Website đó là Onic.vn (ghi nhận tháng 10/2026), và nó được viết bằng chính hệ thống SEO Automation của Onic.
 
-## Dành cho ai
+AI viết rất nhanh. Khó là viết đúng và kiểm soát được. Onic AI SEO Automation gom cả việc SEO vào một vòng khép kín: lập kế hoạch từ khóa, viết bài chuẩn SEO theo lô, làm mới bài cũ, tối ưu Onpage, gắn liên kết nội bộ, đo kết quả bằng Google Search Console. Ở giữa là Brand Context, bộ nhớ thương hiệu riêng của từng website, để bài thứ một trăm vẫn cùng giọng với bài đầu tiên.
 
-Freelancer SEO, agency, chủ shop WooCommerce, doanh nghiệp vừa và nhỏ dùng website WordPress, cần làm content SEO đều đặn mà vẫn giữ quyền kiểm soát. Anh em duyệt bài trước khi xuất bản. Onic không cam kết thứ hạng Google, chỉ giúp làm đúng quy trình SEO nhanh và đều hơn.
+## Hệ sinh thái Onic
 
-## Bắt đầu
+- **Onic AI SEO Automation:** viết hàng trăm bài đúng giọng thương hiệu, bạn duyệt trước khi đăng.
+- **Onic SEO Manager Agent:** tổng biên tập AI, chặn bài trùng và ăn thịt từ khóa trước khi viết.
+- **Onic Social Brand Entity:** biến một bài thành nội dung riêng cho hơn 10 nền tảng mạng xã hội.
+- **Onic Trust Hub:** nơi các website có sản phẩm thật kết nối và trích dẫn nhau.
+- **Onic Web Doctor:** kiểm tra SEO và GEO website miễn phí.
 
-Dùng thử 7 ngày. Bài hướng dẫn và kiến thức SEO, content marketing, SEO AI được cập nhật thường xuyên trên website.
+## Hồ Đình Thắng, người xây dựng Onic
 
-## Liên hệ
+Năm 2012, khi còn là sinh viên Quản trị Kinh doanh Marketing của Đại học Tôn Đức Thắng, Hồ Đình Thắng bắt đầu làm SEO độc lập. Bốn năm đầu là bốn năm tự mày mò kỹ thuật và cách Google xếp hạng.
 
-* Website: [onic.vn](https://onic.vn)
-* Phần mềm SEO AI: [onic.vn/kien-thuc/phan-mem-seo-ai](https://onic.vn/kien-thuc/phan-mem-seo-ai/)
-* Hotline/Zalo: 0862.591.566
-* Email: support@onic.vn
-* Địa chỉ: Quỳnh Phú, Nghệ An, Việt Nam
+Năm 2016, anh sáng lập Ezoom Việt Nam, agency thiết kế web, SEO và tăng trưởng số. Ở đó anh thấy rõ chỗ nghẽn của nghề: càng nhiều khách, càng nhiều việc lặp lại, chất lượng càng khó giữ.
 
-## Kênh chính thức
+Từ 2018 đến 2023, anh phụ trách SEO toàn trình cho một hệ thống thương mại điện tử lớn: hơn 10.000 từ khóa top Google và khoảng 8,77 triệu lượt xem trang. Tên khách hàng được giữ kín theo thỏa thuận bảo mật.
 
-* [LinkedIn](https://www.linkedin.com/company/onic-ai-seo-automation)
-* [YouTube](https://www.youtube.com/@onicautomation)
-* [X](https://x.com/onicautomation)
-* [Instagram](https://www.instagram.com/onicautomation/)
-* [Pinterest](https://www.pinterest.com/onicautomation/)
-* [WordPress](https://onicai.wordpress.com/)
-* [Blogger](https://onicai.blogspot.com/)
-* [dev.to](https://dev.to/onicai)
-* [Hashnode](https://hashnode.com/@onicautomation)
-* [Issuu](https://issuu.com/onicautomation)
-* [About.me](https://about.me/onicautomation)
-* [GitBook](https://onic-ai-seo-automation.gitbook.io/onic-ai-seo-automation-docs)
-* [Google Sites](https://sites.google.com/view/onic-ai-seo-automation)
-* [Notion](https://shared-straw-61e.notion.site/Onic-AI-SEO-Automation-4422480bd00780d8aeeed33779cc25e8)
-* [Scrapbox](https://scrapbox.io/onicautomation/Onic_AI_SEO_Automation)
-* [Crunchbase](https://www.crunchbase.com/organization/onic-ai-seo-automation)
-* [Padlet](https://padlet.com/onicautomation/onic-ai-seo-automation-s026qx36v32m7vxtnldc)
-* [Wix](https://onicautomation.wixsite.com/onic-seo-automation)
-* [Threads](https://www.threads.com/@onicautomation)
-* [Webflow](https://onic-ai-seo-automation.webflow.io/)
-* [Strikingly](https://onicautomation.mystrikingly.com/)
-* [Product Hunt](https://www.producthunt.com/@onicautomation)
-* [Quora](https://www.quora.com/profile/Onic-AI-SEO-Automation)
-* [Teletype](https://teletype.in/@onicautomation)
-* [SlideShare](https://www.slideshare.net/HnhThng4)
-* [Substack](https://substack.com/@onicautomation)
+Năm 2024, anh xây Ovanic.vn, thương hiệu sức khỏe, làm đẹp, để thử quy trình ở một trong những ngành khó SEO nhất. Nhiều từ khóa collagen từng vào Top 1 đến Top 5, có nội dung được Google AI Overview trích dẫn.
+
+Năm 2026, tất cả những gì học được trở thành Onic.
+
+Anh vẫn giữ một nguyên tắc: AI làm phần lặp lại, con người giữ phần phán đoán. Vì vậy bài nào trong Onic cũng vào bản nháp và có người đọc trước khi đăng.
+
+Hồ sơ đầy đủ: [https://onic.vn/ho-dinh-thang/](https://onic.vn/ho-dinh-thang/)
+
+Mang từ khóa khó nhất của bạn vào thử, 7 ngày, trên website thật: [https://onic.vn](https://onic.vn)
+
+### Onic trên mạng xã hội
+
+[Facebook](https://www.facebook.com/onic.vn) | [YouTube](https://www.youtube.com/@onicautomation) | [LinkedIn](https://www.linkedin.com/company/onic-ai-seo-automation/) | [X](https://x.com/onicautomation) | [Instagram](https://www.instagram.com/onicautomation/) | [Threads](https://www.threads.com/@onicautomation) | [Pinterest](https://www.pinterest.com/onicautomation/) | [Telegram](https://t.me/onicautomation)
+
+### Bài viết và kiến thức SEO của Onic
+
+[WordPress](https://onicai.wordpress.com/) | [Blogger](https://onicai.blogspot.com/) | [DEV](https://dev.to/onicai) | [Hashnode](https://hashnode.com/@onicautomation) | [Teletype](https://teletype.in/@onicautomation) | [Substack](https://substack.com/@onicautomation) | [Quora](https://www.quora.com/profile/Onic-AI-SEO-Automation)
+
+### Các trang giới thiệu Onic theo chủ đề
+
+[Hệ thống SEO Automation](https://onicautomation.mystrikingly.com/) | [SEO Automation là gì](https://onic-ai-seo-automation.webflow.io/) | [SEO cho shop WooCommerce](https://onicautomation.wixsite.com/onic-seo-automation) | [Kết quả SEO thật của Onic](https://sites.google.com/view/onic-ai-seo-automation) | [SEO cho agency](https://onic-ai-seo-automation-1.jimdosite.com/)
+
+### Tài liệu Onic
+
+[Sách hướng dẫn GitBook](https://onic-ai-seo-automation.gitbook.io/onic-ai-seo-automation-docs) | [Checklist SEO trên Notion](https://shared-straw-61e.notion.site/Onic-AI-SEO-Automation-4422480bd00780d8aeeed33779cc25e8) | [SlideShare](https://www.slideshare.net/HnhThng4) | [Issuu](https://issuu.com/onicautomation) | [Padlet](https://padlet.com/onicautomation/onic-ai-seo-automation-s026qx36v32m7vxtnldc) | [Scrapbox](https://scrapbox.io/onicautomation/Onic_AI_SEO_Automation)
+
+### Hồ sơ doanh nghiệp
+
+[about.me](https://about.me/onicautomation) | [Crunchbase](https://www.crunchbase.com/organization/onic-ai-seo-automation) | [Product Hunt](https://www.producthunt.com/@onicautomation) | [Gravatar](https://gravatar.com/onicautomation)
+
+### Trên onic.vn nên đọc
+
+[Phần mềm SEO AI](https://onic.vn/kien-thuc/phan-mem-seo-ai/) | [SEO Automation](https://onic.vn/kien-thuc/seo-ai/seo-automation-ai/) | [Brand Context](https://onic.vn/kien-thuc/brand-context/) | [Audit SEO tổng thể](https://onic.vn/kien-thuc/audit-seo-tong-the-website-la-gi/) | [Kiểm tra SEO, GEO miễn phí](https://onic.vn/kiem-tra-seo-geo-website/)
+
+## Onic AI SEO Automation
+
+- **Địa chỉ:** Quỳnh Phú, Nghệ An, Việt Nam
+- **Điện thoại, Zalo:** 0862.591.566
+- **Email:** support@onic.vn
+- **Website:** [https://onic.vn](https://onic.vn)
+- **Giờ làm việc:** Thứ Hai đến Thứ Sáu, 8:00 đến 17:30
+- **Bản đồ:** [https://share.google/TOeg6dIhvP7AeunR0](https://share.google/TOeg6dIhvP7AeunR0)
